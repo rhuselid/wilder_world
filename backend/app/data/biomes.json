@@ -1,0 +1,88 @@
+{
+  "biomes": {
+    "suburban_lawn": {
+      "name": "Suburban Lawn",
+      "description": "A typical manicured lawn with short grass. Low ecological value but familiar to residents.",
+      "color": "#7ec850",
+      "supports_species": false,
+      "eco_tip": "Even converting a small patch of lawn to native plants can support pollinators. Try leaving a section unmowed!"
+    },
+    "vacant_lot": {
+      "name": "Vacant Lot",
+      "description": "An empty lot with bare soil and scattered weeds. Potential for restoration.",
+      "color": "#c4a656",
+      "supports_species": false,
+      "eco_tip": "Vacant lots are opportunities! Community groups can transform them into pocket parks and pollinator gardens."
+    },
+    "parking_lot": {
+      "name": "Parking Lot",
+      "description": "Impervious asphalt. No ecological value and contributes to stormwater runoff.",
+      "color": "#666666",
+      "supports_species": false,
+      "eco_tip": "Permeable pavement and bioswales can reduce stormwater pollution from parking areas."
+    },
+    "mall": {
+      "name": "Shopping Mall",
+      "description": "A large commercial building with a big footprint. Hard to convert but valuable land.",
+      "color": "#999999",
+      "supports_species": false,
+      "eco_tip": "Green roofs on commercial buildings can provide habitat for pollinators and reduce urban heat island effects."
+    },
+    "woods": {
+      "name": "Woodland",
+      "description": "A mix of deciduous and evergreen trees providing canopy cover, leaf litter, and nesting sites.",
+      "color": "#2d6a1e",
+      "supports_species": true,
+      "eco_tip": "Dead trees (snags) are vital habitat! Woodpeckers, owls, and bats all depend on them. Leave standing dead trees when safe."
+    },
+    "meadow": {
+      "name": "Meadow",
+      "description": "Open grassland with wildflowers and native grasses. Important for pollinators and ground-nesting birds.",
+      "color": "#a8c256",
+      "supports_species": true,
+      "eco_tip": "Native meadows need occasional mowing or burning to prevent succession to forest. Timing matters -- mow in late fall to protect nesting birds."
+    },
+    "wetland": {
+      "name": "Wetland",
+      "description": "Marshy area with standing water, cattails, and sedges. Critical for amphibians and water filtration.",
+      "color": "#4a8c6f",
+      "supports_species": true,
+      "eco_tip": "Wetlands filter pollution, reduce flooding, and support incredible biodiversity. Protecting existing wetlands is one of the best things communities can do."
+    },
+    "garden": {
+      "name": "Garden",
+      "description": "A cultivated garden with ornamental plants. Some wildlife value depending on plant choices.",
+      "color": "#e07040",
+      "supports_species": true,
+      "eco_tip": "Choose native plants for your garden! They support 10-50x more caterpillar species than non-natives, feeding the birds."
+    },
+    "native_garden": {
+      "name": "Native Plant Garden",
+      "description": "A garden planted exclusively with native species. High ecological value and beautiful year-round.",
+      "color": "#d4a030",
+      "supports_species": true,
+      "eco_tip": "Doug Tallamy's research shows that native oak trees alone support over 500 species of caterpillars. That's a buffet for baby birds!"
+    },
+    "pond": {
+      "name": "Pond",
+      "description": "A small body of fresh water. Essential for fish, amphibians, and dragonflies.",
+      "color": "#3a7cbd",
+      "supports_species": true,
+      "eco_tip": "Even a small backyard pond can support frogs, dragonflies, and visiting birds. No fish needed -- they eat the amphibian eggs!"
+    },
+    "ocean": {
+      "name": "Ocean",
+      "description": "Open salt water at the edge of the map. Supports marine and shore species.",
+      "color": "#1a5a8a",
+      "supports_species": true,
+      "eco_tip": "Coastal waters are critical for migratory birds and marine life. Protecting shorelines helps entire ecosystems."
+    },
+    "beach": {
+      "name": "Beach",
+      "description": "Sandy shore between ocean and land. Critical for shorebirds and coastal species.",
+      "color": "#e8d4a0",
+      "supports_species": true,
+      "eco_tip": "Beaches provide nesting habitat for shorebirds. Keep dogs on leash and avoid disturbing nesting areas."
+    }
+  }
+}

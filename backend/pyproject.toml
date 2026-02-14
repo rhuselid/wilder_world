@@ -1,0 +1,9 @@
+[project]
+name = "wilder-world-backend"
+version = "0.1.0"
+description = "Backend for Wilder World - a cozy rewilding browser game"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
